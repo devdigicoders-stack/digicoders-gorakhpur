@@ -2778,245 +2778,16 @@
                     ceremonies.</p>
             </div>
 
-            <!-- Filter Tabs -->
-            <div class="d-flex justify-content-center gap-2 mb-4 flex-wrap">
+            <!-- Filter Tabs (populated dynamically from Branch Activity API) -->
+            <div class="d-flex justify-content-center gap-2 mb-4 flex-wrap" id="gallery-filters">
                 <button class="btn btn-sm btn-brand-blue rounded-pill px-3 py-2 filter-btn" data-filter="all">All
                     Photos</button>
-                <button class="btn btn-sm btn-outline-brand-blue rounded-pill px-3 py-2 filter-btn"
-                    data-filter="training">Class Training</button>
-                <button class="btn btn-sm btn-outline-brand-blue rounded-pill px-3 py-2 filter-btn"
-                    data-filter="placement">Placements</button>
-                <button class="btn btn-sm btn-outline-brand-blue rounded-pill px-3 py-2 filter-btn"
-                    data-filter="campus">Campus
-                    Life</button>
-                <button class="btn btn-sm btn-outline-brand-blue rounded-pill px-3 py-2 filter-btn"
-                    data-filter="workshop">Workshops</button>
             </div>
 
             <div class="row g-3" id="gallery-grid">
-                <!-- Static Gallery Items -->
-                <!-- Item 1: Class Training -->
-                <div class="col-lg-3 col-md-4 col-6 gallery-item" data-category="training" data-aos="zoom-in">
-                    <div class="glass-card overflow-hidden" style="border-radius: 6px;">
-                        <div class="position-relative overflow-hidden"
-                            style="height: 200px; background: rgba(0, 0, 0, 0.05); cursor: pointer;">
-                            <img src="{{ asset('assets/gallery/digicoders-gorakhpur-classroom-cs-it-training.jpeg') }}"
-                                class="w-100 h-100 object-fit-cover gallery-img" alt="Interactive Coding Classroom Session" title="Interactive Coding Classroom Session - DigiCoders Gorakhpur">
-                        </div>
-                    </div>
-                </div>
-
-               
-
-
-                <!-- Item 4B: Placement Drive Interview -->
-                <div class="col-lg-3 col-md-4 col-6 gallery-item" data-category="placement" data-aos="zoom-in">
-                    <div class="glass-card overflow-hidden" style="border-radius: 6px;">
-                        <div class="position-relative overflow-hidden"
-                            style="height: 200px; background: rgba(0, 0, 0, 0.05); cursor: pointer;">
-                            <img src="{{ asset('assets/gallery/digicoders-placement-drive-hiring-interview.jpg') }}"
-                                class="w-100 h-100 object-fit-cover gallery-img" alt="Placement Drive & Hiring Interview Session" title="Placement Drive & Hiring Interview Session - DigiCoders">
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Item 4C: Placement Web Dev Team Interview -->
-                <div class="col-lg-3 col-md-4 col-6 gallery-item" data-category="placement" data-aos="zoom-in">
-                    <div class="glass-card overflow-hidden" style="border-radius: 6px;">
-                        <div class="position-relative overflow-hidden"
-                            style="height: 200px; background: rgba(0, 0, 0, 0.05); cursor: pointer;">
-                            <img src="{{ asset('assets/gallery/digicoders-placement-web-dev-interview.jpg') }}"
-                                class="w-100 h-100 object-fit-cover gallery-img" alt="Placement Interview Session Web Dev Team" title="Placement Interview Session Web Dev Team">
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Item 4D: Placement App Dev Round Table -->
-                <div class="col-lg-3 col-md-4 col-6 gallery-item" data-category="placement" data-aos="zoom-in">
-                    <div class="glass-card overflow-hidden" style="border-radius: 6px;">
-                        <div class="position-relative overflow-hidden"
-                            style="height: 200px; background: rgba(0, 0, 0, 0.05); cursor: pointer;">
-                            <img src="{{ asset('assets/gallery/digicoders-placement-app-dev-round-table.jpg') }}"
-                                class="w-100 h-100 object-fit-cover gallery-img" alt="Placement Interview Round Table Discussion" title="Placement Interview Round Table Discussion">
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Item 4E: Placement Technical Panel Interview -->
-                <div class="col-lg-3 col-md-4 col-6 gallery-item" data-category="placement" data-aos="zoom-in">
-                    <div class="glass-card overflow-hidden" style="border-radius: 6px;">
-                        <div class="position-relative overflow-hidden"
-                            style="height: 200px; background: rgba(0, 0, 0, 0.05); cursor: pointer;">
-                            <img src="{{ asset('assets/gallery/digicoders-placement-technical-panel-interview.jpg') }}"
-                                class="w-100 h-100 object-fit-cover gallery-img" alt="Technical Panel Interview Session" title="Technical Panel Interview Session">
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Item 4F: Placement One-on-One Interview -->
-                <div class="col-lg-3 col-md-4 col-6 gallery-item" data-category="placement" data-aos="zoom-in">
-                    <div class="glass-card overflow-hidden" style="border-radius: 6px;">
-                        <div class="position-relative overflow-hidden"
-                            style="height: 200px; background: rgba(0, 0, 0, 0.05); cursor: pointer;">
-                            <img src="{{ asset('assets/gallery/digicoders-placement-one-on-one-interview.jpg') }}"
-                                class="w-100 h-100 object-fit-cover gallery-img" alt="One-on-One Technical Interview Evaluation" title="One-on-One Technical Interview Evaluation">
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Item 5: Campus Life -->
-                <div class="col-lg-3 col-md-4 col-6 gallery-item" data-category="campus" data-aos="zoom-in">
-                    <div class="glass-card overflow-hidden" style="border-radius: 6px;">
-                        <div class="position-relative overflow-hidden"
-                            style="height: 200px; background: rgba(0, 0, 0, 0.05); cursor: pointer;">
-                            <img src="{{ asset('assets/gallery/digicoders-gorakhpur-hr-department-office.jpeg') }}"
-                                class="w-100 h-100 object-fit-cover gallery-img"
-                                alt="Collaborative Brainstorming in Meeting Room" title="Collaborative Brainstorming in Meeting Room - DigiCoders Office">
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Item 6: Campus Life -->
-                <div class="col-lg-3 col-md-4 col-6 gallery-item" data-category="campus" data-aos="zoom-in">
-                    <div class="glass-card overflow-hidden" style="border-radius: 6px;">
-                        <div class="position-relative overflow-hidden"
-                            style="height: 200px; background: rgba(0, 0, 0, 0.05); cursor: pointer;">
-                            <img src="{{ asset('assets/gallery/digicoders-gorakhpur-office-front-view.jpeg') }}"
-                                class="w-100 h-100 object-fit-cover gallery-img" alt="Modern IT Labs & Startup Workspace" title="Modern IT Labs & Startup Workspace - DigiCoders Gorakhpur">
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Item 8: Trainers at Buddha Campus -->
-                <div class="col-lg-3 col-md-4 col-6 gallery-item" data-category="campus" data-aos="zoom-in">
-                    <div class="glass-card overflow-hidden" style="border-radius: 6px;">
-                        <div class="position-relative overflow-hidden"
-                            style="height: 200px; background: rgba(0, 0, 0, 0.05); cursor: pointer;">
-                            <img src="{{ asset('assets/gallery/digicoders-trainers-buddha-campus-gorakhpur.jpg') }}"
-                                class="w-100 h-100 object-fit-cover gallery-img" alt="DigiCoders Trainers at Buddha Campus Gorakhpur" title="DigiCoders Trainers at Buddha Campus Gorakhpur">
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Item 9: Buddha Campus Gate Group Photo -->
-                <div class="col-lg-3 col-md-4 col-6 gallery-item" data-category="campus" data-aos="zoom-in">
-                    <div class="glass-card overflow-hidden" style="border-radius: 6px;">
-                        <div class="position-relative overflow-hidden"
-                            style="height: 200px; background: rgba(0, 0, 0, 0.05); cursor: pointer;">
-                            <img src="{{ asset('assets/gallery/IMG_20260621_145013355_HDR.jpg') }}"
-                                class="w-100 h-100 object-fit-cover gallery-img" alt="DigiCoders Team & Students at Buddha Institute Gate" title="DigiCoders Team & Students at Buddha Institute Gate">
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Item 10: Campus Training Batch Photo -->
-                <div class="col-lg-3 col-md-4 col-6 gallery-item" data-category="campus" data-aos="zoom-in">
-                    <div class="glass-card overflow-hidden" style="border-radius: 6px;">
-                        <div class="position-relative overflow-hidden"
-                            style="height: 200px; background: rgba(0, 0, 0, 0.05); cursor: pointer;">
-                            <img src="{{ asset('assets/gallery/IMG_20260621_144441237_HDR.jpg') }}"
-                                class="w-100 h-100 object-fit-cover gallery-img" alt="DigiCoders Campus Training Batch Photo" title="DigiCoders Campus Training Batch Photo">
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Item 11: Campus Activity & Mentorship Group -->
-                <div class="col-lg-3 col-md-4 col-6 gallery-item" data-category="campus" data-aos="zoom-in">
-                    <div class="glass-card overflow-hidden" style="border-radius: 6px;">
-                        <div class="position-relative overflow-hidden"
-                            style="height: 200px; background: rgba(0, 0, 0, 0.05); cursor: pointer;">
-                            <img src="{{ asset('assets/gallery/IMG_20260621_144534502_HDR.jpg') }}"
-                                class="w-100 h-100 object-fit-cover gallery-img" alt="DigiCoders Trainers & Students Campus Activity" title="DigiCoders Trainers & Students Campus Activity">
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Item 12: Campus Computer Lab Session -->
-                <div class="col-lg-3 col-md-4 col-6 gallery-item" data-category="training" data-aos="zoom-in">
-                    <div class="glass-card overflow-hidden" style="border-radius: 6px;">
-                        <div class="position-relative overflow-hidden"
-                            style="height: 200px; background: rgba(0, 0, 0, 0.05); cursor: pointer;">
-                            <img src="{{ asset('assets/gallery/IMG_20260621_130940071.jpg') }}"
-                                class="w-100 h-100 object-fit-cover gallery-img" alt="Practical Coding Session in Campus Computer Lab" title="Practical Coding Session in Campus Computer Lab">
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Item 13: Campus Workshop & PitchFest -->
-                <div class="col-lg-3 col-md-4 col-6 gallery-item" data-category="workshop" data-aos="zoom-in">
-                    <div class="glass-card overflow-hidden" style="border-radius: 6px;">
-                        <div class="position-relative overflow-hidden"
-                            style="height: 200px; background: rgba(0, 0, 0, 0.05); cursor: pointer;">
-                            <img src="{{ asset('assets/gallery/IMG_20260621_130645494.jpg') }}"
-                                class="w-100 h-100 object-fit-cover gallery-img" alt="Buddha Startup PitchFest & Seminar Workshop" title="Buddha Startup PitchFest & Seminar Workshop">
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Item 14: Workshop Seminar Auditorium -->
-                <div class="col-lg-3 col-md-4 col-6 gallery-item" data-category="workshop" data-aos="zoom-in">
-                    <div class="glass-card overflow-hidden" style="border-radius: 6px;">
-                        <div class="position-relative overflow-hidden"
-                            style="height: 200px; background: rgba(0, 0, 0, 0.05); cursor: pointer;">
-                            <img src="{{ asset('assets/gallery/digicoders-workshop-seminar-auditorium.jpg') }}"
-                                class="w-100 h-100 object-fit-cover gallery-img" alt="DigiCoders Seminar and Workshop Batch" title="DigiCoders Seminar and Workshop Batch">
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Item 15: Workshop Felicitation Bouquet -->
-                <div class="col-lg-3 col-md-4 col-6 gallery-item" data-category="workshop" data-aos="zoom-in">
-                    <div class="glass-card overflow-hidden" style="border-radius: 6px;">
-                        <div class="position-relative overflow-hidden"
-                            style="height: 200px; background: rgba(0, 0, 0, 0.05); cursor: pointer;">
-                            <img src="{{ asset('assets/gallery/digicoders-workshop-felicitation-bouquet.jpg') }}"
-                                class="w-100 h-100 object-fit-cover gallery-img" alt="Workshop Speaker Felicitation Ceremony" title="Workshop Speaker Felicitation Ceremony">
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Item 16: Workshop Award Memento Presentation -->
-                <div class="col-lg-3 col-md-4 col-6 gallery-item" data-category="workshop" data-aos="zoom-in">
-                    <div class="glass-card overflow-hidden" style="border-radius: 6px;">
-                        <div class="position-relative overflow-hidden"
-                            style="height: 200px; background: rgba(0, 0, 0, 0.05); cursor: pointer;">
-                            <img src="{{ asset('assets/gallery/digicoders-workshop-memento-award.jpg') }}"
-                                class="w-100 h-100 object-fit-cover gallery-img" alt="Workshop Honor Memento Award Presentation" title="Workshop Honor Memento Award Presentation">
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Item 17: Incubation Cell Felicitation -->
-                <div class="col-lg-3 col-md-4 col-6 gallery-item" data-category="workshop" data-aos="zoom-in">
-                    <div class="glass-card overflow-hidden" style="border-radius: 6px;">
-                        <div class="position-relative overflow-hidden"
-                            style="height: 200px; background: rgba(0, 0, 0, 0.05); cursor: pointer;">
-                            <img src="{{ asset('assets/gallery/digicoders-workshop-incubation-cell.jpg') }}"
-                                class="w-100 h-100 object-fit-cover gallery-img" alt="Buddha Incubation Cell Workshop Felicitation" title="Buddha Incubation Cell Workshop Felicitation">
-                        </div>
-                    </div>
-                </div>
-                {{-- Dynamic code commented out
-                @forelse($gallery as $g)
-                <div class="col-lg-3 col-md-4 col-6 gallery-item" data-category="{{ $g->category }}" data-aos="zoom-in">
-                    <div class="glass-card overflow-hidden" style="border-radius: 4px;">
-                        <div class="position-relative overflow-hidden"
-                            style="height: 180px; background: rgba(0, 0, 0, 0.05);">
-                            <img src="{{ asset($g->image) }}" class="w-100 h-100 object-fit-cover gallery-img"
-                                alt="{{ $g->title }}">
-                        </div>
-                        <div class="p-3">
-                            <small class="text-brand-blue uppercase fw-semibold d-block text-xs mb-1">{{
-                                strtoupper($g->category) }}</small>
-                            <span class="fw-semibold text-sm d-block text-truncate" title="{{ $g->title }}">{{ $g->title ??
-                                'Campus event' }}</span>
-                        </div>
-                    </div>
-                </div>
-                @empty
-                <p class="text-center w-100 text-secondary">No gallery images seeded.</p>
-                @endforelse
-                --}}
+            </div>
+                
+            </div>
             </div>
         </div>
     </section>
@@ -3510,53 +3281,107 @@
 
             loadBlogs();
 
-            // Gallery Filter Logic
-            const filterBtns = document.querySelectorAll('.filter-btn');
-            const galleryItems = document.querySelectorAll('.gallery-item');
+            // Branch Activity Gallery API Fetch, Filter & Lightbox
+            const loadBranchGallery = async () => {
+                const filtersContainer = document.getElementById('gallery-filters');
+                const galleryGrid = document.getElementById('gallery-grid');
+                if (!filtersContainer || !galleryGrid) return;
 
-            filterBtns.forEach(btn => {
-                btn.addEventListener('click', () => {
-                    // Update active states
-                    filterBtns.forEach(b => {
-                        b.classList.remove('btn-brand-blue');
-                        b.classList.add('btn-outline-brand-blue');
+                let allActivities = [];
+
+                const renderGalleryItems = (items) => {
+                    if (!items || items.length === 0) {
+                        galleryGrid.innerHTML = '<div class="col-12 text-center py-4 text-secondary">No activity photos found for this category.</div>';
+                        return;
+                    }
+
+                    galleryGrid.innerHTML = items.map((item) => `
+                        <div class="col-lg-3 col-md-4 col-6 gallery-item" data-category="${item.category_id}">
+                            <div class="glass-card overflow-hidden h-100" style="border-radius: 6px;">
+                                <div class="position-relative overflow-hidden" style="height: 200px; background: rgba(0, 0, 0, 0.05); cursor: pointer;">
+                                    <img src="${item.image_url}"
+                                        class="w-100 h-100 object-fit-cover gallery-img"
+                                        alt="${item.activity_name || 'DigiCoders Branch Activity'}"
+                                        title="${item.activity_name || 'DigiCoders Branch Activity'}"
+                                        loading="lazy">
+                                </div>
+                                <div class="p-2 px-3">
+                                    <span class="fw-semibold small d-block text-body">${item.activity_name || 'Campus Activity'}</span>
+                                </div>
+                            </div>
+                        </div>
+                    `).join('');
+                };
+
+                try {
+                    const response = await fetch('https://thedigicoders.com/api/branch-activities?branch=gorakhpur');
+                    if (!response.ok) throw new Error('Failed to fetch branch activities');
+                    const json = await response.json();
+
+                    if (!json.status) throw new Error('API returned status false');
+
+                    allActivities = Array.isArray(json.data) ? json.data : [];
+                    const categories = Array.isArray(json.categories) ? json.categories : [];
+
+                    // Render category filter buttons
+                    filtersContainer.innerHTML = '<button class="btn btn-sm btn-brand-blue rounded-pill px-3 py-2 filter-btn" data-filter="all">All Photos</button>';
+                    categories.forEach((cat) => {
+                        const btn = document.createElement('button');
+                        btn.className = 'btn btn-sm btn-outline-brand-blue rounded-pill px-3 py-2 filter-btn';
+                        btn.setAttribute('data-filter', String(cat.id));
+                        btn.textContent = cat.category_name;
+                        filtersContainer.appendChild(btn);
                     });
-                    btn.classList.add('btn-brand-blue');
-                    btn.classList.remove('btn-outline-brand-blue');
 
-                    const filterValue = btn.getAttribute('data-filter');
+                    // Bind filter click events
+                    filtersContainer.querySelectorAll('.filter-btn').forEach((btn) => {
+                        btn.addEventListener('click', () => {
+                            filtersContainer.querySelectorAll('.filter-btn').forEach((b) => {
+                                b.classList.remove('btn-brand-blue');
+                                b.classList.add('btn-outline-brand-blue');
+                            });
+                            btn.classList.add('btn-brand-blue');
+                            btn.classList.remove('btn-outline-brand-blue');
 
-                    galleryItems.forEach(item => {
-                        if (filterValue === 'all' || item.getAttribute('data-category') === filterValue) {
-                            item.classList.remove('d-none');
-                        } else {
-                            item.classList.add('d-none');
-                        }
+                            const filterVal = btn.getAttribute('data-filter');
+                            if (filterVal === 'all') {
+                                renderGalleryItems(allActivities);
+                            } else {
+                                const catId = Number(filterVal);
+                                renderGalleryItems(allActivities.filter((item) => Number(item.category_id) === catId));
+                            }
+                        });
                     });
-                });
-            });
+
+                    renderGalleryItems(allActivities);
+                } catch (error) {
+                    console.error('Error loading branch activity gallery:', error);
+                    galleryGrid.innerHTML = '<div class="col-12 text-center py-4 text-secondary">Unable to load branch activity photos right now.</div>';
+                }
+            };
+
+            loadBranchGallery();
 
             // Redirect to contact page with course pre-selected on Program modal register click
             document.querySelectorAll('.index-program-register').forEach(btn => {
                 btn.addEventListener('click', () => {
-                    const programName = btn.getAttribute('data-program-name');
                     window.location.href = "https://thedigicoders.com/registration";
                 });
             });
 
-            // Gallery Image Zoom Modal Logic
+            // Gallery Image Zoom Modal Logic (delegated for dynamic items)
             const galleryModalElement = document.getElementById('galleryZoomModal');
-            if(galleryModalElement) {
+            const galleryGridEl = document.getElementById('gallery-grid');
+            if (galleryModalElement && galleryGridEl) {
                 const galleryModal = new bootstrap.Modal(galleryModalElement);
                 const galleryModalImg = document.getElementById('galleryZoomModalImg');
 
-                document.querySelectorAll('.gallery-img').forEach(img => {
-                    img.style.cursor = 'pointer';
-                    img.addEventListener('click', function() {
-                        galleryModalImg.src = this.src;
-                        galleryModalImg.alt = this.alt;
-                        galleryModal.show();
-                    });
+                galleryGridEl.addEventListener('click', (e) => {
+                    const img = e.target.closest('.gallery-img');
+                    if (!img) return;
+                    galleryModalImg.src = img.src;
+                    galleryModalImg.alt = img.alt;
+                    galleryModal.show();
                 });
             }
         });
