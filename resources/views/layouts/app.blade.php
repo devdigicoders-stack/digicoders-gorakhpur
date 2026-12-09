@@ -270,6 +270,10 @@
                     <i class="bi bi-telephone-fill"></i>
                     +91-9801017529
                 </a>
+                <a href="tel:9198483820" class="topbar-link" title="Call DigiCoders Technologies">
+                    <i class="bi bi-telephone-fill"></i>
+                    +91-9198483820
+                </a>
                 <a href="mailto:digicoderstech@gmail.com" class="topbar-link" title="Email DigiCoders Technologies">
                     <i class="bi bi-envelope-fill"></i>
                     digicoderstech@gmail.com
@@ -280,10 +284,10 @@
                 </a>
             </div>
             <div class="d-flex align-items-center gap-3">
-                <span class="topbar-admission-badge">
+                <a href="https://thedigicoders.com/registration" target="_blank" rel="noopener noreferrer" class="topbar-admission-badge text-decoration-none">
                     <span class="pulse-dot"></span>
-                    Admissions Open 2026
-                </span>
+                    Admissions Open for 2027
+                </a>
                 <div class="topbar-divider"></div>
                 <div class="d-flex align-items-center gap-2">
                     <a href="https://www.facebook.com/DigiCodersTech/" target="_blank" class="topbar-social-icon"

@@ -4753,3 +4753,228 @@ a.footer-contact-value:hover {
         height: 34px !important;
     }
 }
+
+/* ============================================================
+   Course Sections (#vocational-training, #fullstack-programs, #professional-courses)
+   ============================================================ */
+#vocational-training,
+#fullstack-programs,
+#professional-courses {
+    position: relative;
+}
+
+/* Color Utilities scoped to Course Sections */
+:is(#vocational-training, #fullstack-programs, #professional-courses) .text-blue,
+:is(#vocational-training, #fullstack-programs, #professional-courses) .text-brand-blue {
+    color: var(--blue) !important;
+}
+
+:is(#vocational-training, #fullstack-programs, #professional-courses) .text-orange {
+    color: var(--orange) !important;
+}
+
+[data-theme="dark"] :is(#vocational-training, #fullstack-programs, #professional-courses) .text-blue,
+[data-theme="dark"] :is(#vocational-training, #fullstack-programs, #professional-courses) .text-brand-blue {
+    color: #4db8ff !important;
+}
+
+[data-theme="dark"] :is(#vocational-training, #fullstack-programs, #professional-courses) .text-orange {
+    color: #ff8a56 !important;
+}
+
+:is(#vocational-training, #fullstack-programs, #professional-courses) .bg-blue,
+:is(#vocational-training, #fullstack-programs, #professional-courses) .bg-primary:not(.bg-opacity-10) {
+    background-color: var(--blue) !important;
+    color: #ffffff !important;
+}
+
+:is(#vocational-training, #fullstack-programs, #professional-courses) .bg-orange {
+    background-color: var(--orange) !important;
+    color: #ffffff !important;
+}
+
+:is(#vocational-training, #fullstack-programs, #professional-courses) .bg-blue-subtle {
+    background-color: rgba(0, 109, 171, 0.12) !important;
+}
+
+:is(#vocational-training, #fullstack-programs, #professional-courses) .bg-orange-subtle {
+    background-color: rgba(231, 96, 40, 0.12) !important;
+}
+
+:is(#vocational-training, #fullstack-programs, #professional-courses) .bg-primary.bg-opacity-10 {
+    background-color: rgba(0, 109, 171, 0.12) !important;
+    color: var(--blue) !important;
+}
+
+[data-theme="dark"] :is(#vocational-training, #fullstack-programs, #professional-courses) .bg-blue-subtle,
+[data-theme="dark"] :is(#vocational-training, #fullstack-programs, #professional-courses) .bg-primary.bg-opacity-10 {
+    background-color: rgba(77, 184, 255, 0.15) !important;
+    color: #4db8ff !important;
+}
+
+[data-theme="dark"] :is(#vocational-training, #fullstack-programs, #professional-courses) .bg-orange-subtle {
+    background-color: rgba(255, 138, 86, 0.15) !important;
+}
+
+:is(#vocational-training, #fullstack-programs, #professional-courses) .border-orange-subtle {
+    border-color: rgba(231, 96, 40, 0.25) !important;
+}
+
+/* Badges Polish */
+:is(#vocational-training, #fullstack-programs, #professional-courses) .badge {
+    font-family: 'Inter', sans-serif;
+    letter-spacing: 0.01em;
+    line-height: 1.35;
+}
+
+/* Roadmap Circles sit cleanly above progress line */
+:is(#vocational-training, #fullstack-programs, #professional-courses) .rounded-circle {
+    position: relative;
+    z-index: 2;
+}
+
+/* Cards Polish */
+:is(#vocational-training, #fullstack-programs, #professional-courses) .glass-card {
+    border-radius: 14px;
+}
+
+/* Nav Pills Override (removes navbar underline & fixes active contrast) */
+:is(#vocational-training, #fullstack-programs, #professional-courses) .nav-pills .nav-link {
+    background: var(--glass-bg) !important;
+    border: 1px solid var(--glass-border) !important;
+    color: var(--text-primary) !important;
+    border-radius: 12px !important;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.95rem;
+    padding: 0.85rem 1.4rem !important;
+    box-shadow: 0 4px 14px var(--glass-shadow);
+    transition: all 0.25s ease;
+}
+
+:is(#vocational-training, #fullstack-programs, #professional-courses) .nav-pills .nav-link::after {
+    display: none !important;
+}
+
+:is(#vocational-training, #fullstack-programs, #professional-courses) .nav-pills .nav-link:hover {
+    background: rgba(0, 109, 171, 0.1) !important;
+    border-color: rgba(0, 109, 171, 0.35) !important;
+    color: var(--blue) !important;
+    transform: translateY(-2px);
+}
+
+[data-theme="dark"] :is(#vocational-training, #fullstack-programs, #professional-courses) .nav-pills .nav-link:hover {
+    color: #4db8ff !important;
+}
+
+:is(#vocational-training, #fullstack-programs, #professional-courses) .nav-pills .nav-link.active,
+:is(#vocational-training, #fullstack-programs, #professional-courses) .nav-pills .nav-link.active:hover {
+    background: linear-gradient(135deg, var(--blue), #005282) !important;
+    border-color: transparent !important;
+    color: #ffffff !important;
+    box-shadow: 0 8px 22px rgba(0, 109, 171, 0.3) !important;
+    transform: translateY(-2px);
+}
+
+:is(#vocational-training, #fullstack-programs, #professional-courses) .nav-pills .nav-link.active i {
+    color: #ffffff !important;
+}
+
+/* Course Action Buttons */
+:is(#vocational-training, #fullstack-programs, #professional-courses) .btn-blue-grad {
+    background: linear-gradient(135deg, var(--blue), #005282) !important;
+    color: #ffffff !important;
+    border: none !important;
+    border-radius: 8px;
+    font-weight: 600;
+    box-shadow: 0 4px 14px rgba(0, 109, 171, 0.25);
+    transition: all 0.25s ease;
+}
+
+:is(#vocational-training, #fullstack-programs, #professional-courses) .btn-blue-grad:hover {
+    background: linear-gradient(135deg, #005282, var(--blue)) !important;
+    color: #ffffff !important;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 18px rgba(0, 109, 171, 0.35);
+}
+
+:is(#vocational-training, #fullstack-programs, #professional-courses) .btn-orange-grad {
+    background: linear-gradient(135deg, var(--orange), #c94c18) !important;
+    color: #ffffff !important;
+    border: none !important;
+    border-radius: 8px;
+    font-weight: 600;
+    box-shadow: 0 4px 14px rgba(231, 96, 40, 0.25);
+    transition: all 0.25s ease;
+}
+
+:is(#vocational-training, #fullstack-programs, #professional-courses) .btn-orange-grad:hover {
+    background: linear-gradient(135deg, #c94c18, var(--orange)) !important;
+    color: #ffffff !important;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 18px rgba(231, 96, 40, 0.35);
+}
+
+:is(#vocational-training, #fullstack-programs, #professional-courses) .btn-link {
+    font-size: 0.875rem;
+    transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+:is(#vocational-training, #fullstack-programs, #professional-courses) .btn-link:hover {
+    opacity: 0.85;
+}
+
+/* Accordion Styling inside Fullstack Programs */
+:is(#vocational-training, #fullstack-programs, #professional-courses) .accordion-item-custom {
+    border: 1px solid var(--glass-border) !important;
+    background: var(--glass-bg) !important;
+    border-radius: 10px !important;
+    margin-bottom: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px var(--glass-shadow);
+}
+
+:is(#vocational-training, #fullstack-programs, #professional-courses) .accordion-button-custom {
+    background: transparent !important;
+    color: var(--text-primary) !important;
+    font-weight: 600;
+    padding: 16px 20px;
+    box-shadow: none !important;
+    border: none !important;
+}
+
+:is(#vocational-training, #fullstack-programs, #professional-courses) .accordion-button-custom:not(.collapsed) {
+    color: var(--blue) !important;
+    border-bottom: 1px solid var(--glass-border) !important;
+}
+
+[data-theme="dark"] :is(#vocational-training, #fullstack-programs, #professional-courses) .accordion-button-custom:not(.collapsed) {
+    color: #4db8ff !important;
+}
+
+[data-theme="dark"] :is(#vocational-training, #fullstack-programs, #professional-courses) .accordion-button-custom::after {
+    filter: invert(1);
+}
+
+/* Syllabus Scrollbar */
+:is(#vocational-training, #fullstack-programs, #professional-courses) .syllabus-list::-webkit-scrollbar {
+    width: 6px;
+}
+
+:is(#vocational-training, #fullstack-programs, #professional-courses) .syllabus-list::-webkit-scrollbar-track {
+    background: rgba(0, 109, 171, 0.06);
+    border-radius: 4px;
+}
+
+:is(#vocational-training, #fullstack-programs, #professional-courses) .syllabus-list::-webkit-scrollbar-thumb {
+    background: var(--blue);
+    border-radius: 4px;
+}
+
+/* Fee Table Dark/Light Mode Support */
+#professional-courses .table {
+    --bs-table-bg: transparent;
+    --bs-table-color: var(--text-primary);
+    --bs-table-border-color: var(--glass-border);
+    --bs-table-hover-bg: rgba(0, 109, 171, 0.06);
+    --bs-table-hover-color: var(--text-primary);
+}
